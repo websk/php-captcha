@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file.
 
+## 3.0.1 - 2026-12-23
+
+### Changed
+
+- Require Slim ^4.16.3 and refresh the Composer lock file.
+
 ## 3.0.0 - 2026-10-12
 
 ### Added
